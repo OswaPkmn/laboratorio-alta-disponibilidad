@@ -1,0 +1,74 @@
+=== 1. CONTROL PLANE ===
+NAME                               READY   STATUS    RESTARTS        AGE   IP             NODE       NOMINATED NODE   READINESS GATES
+coredns-559f6c778d-pfbq7           1/1     Running   2 (9m18s ago)   16d   10.244.0.2     minikube   <none>           <none>
+etcd-minikube                      1/1     Running   2 (9m18s ago)   16d   192.168.49.2   minikube   <none>           <none>
+kindnet-45x2n                      1/1     Running   2 (9m18s ago)   16d   192.168.49.2   minikube   <none>           <none>
+kube-apiserver-minikube            1/1     Running   2 (9m18s ago)   16d   192.168.49.2   minikube   <none>           <none>
+kube-controller-manager-minikube   1/1     Running   2 (9m18s ago)   16d   192.168.49.2   minikube   <none>           <none>
+kube-proxy-lpsst                   1/1     Running   2 (9m18s ago)   16d   192.168.49.2   minikube   <none>           <none>
+kube-scheduler-minikube            1/1     Running   2 (9m18s ago)   16d   192.168.49.2   minikube   <none>           <none>
+storage-provisioner                1/1     Running   4 (8m20s ago)   16d   192.168.49.2   minikube   <none>           <none>
+Warning: v1 ComponentStatus is deprecated in v1.19+
+NAME                 STATUS    MESSAGE   ERROR
+controller-manager   Healthy   ok        
+scheduler            Healthy   ok        
+etcd-0               Healthy   ok        
+
+=== 2. EVENTOS DEL DEPLOYMENT ===
+LAST SEEN   TYPE      REASON                    OBJECT                                    MESSAGE
+4d5h        Warning   Unhealthy                 pod/catalog-service-7798997c8d-449xn      Readiness probe failed: HTTP probe failed with statuscode: 503
+4d6h        Warning   Unhealthy                 pod/catalog-service-7798997c8d-449xn      Readiness probe failed: Get "http://10.244.0.2:8080/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+4d6h        Warning   Unhealthy                 pod/catalog-service-7798997c8d-449xn      Liveness probe failed: Get "http://10.244.0.2:8080/live": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+9m16s       Normal    NodeHasSufficientPID      node/minikube                             Node minikube status is now: NodeHasSufficientPID
+9m17s       Normal    Starting                  node/minikube                             Starting kubelet.
+9m16s       Normal    NodeHasSufficientMemory   node/minikube                             Node minikube status is now: NodeHasSufficientMemory
+9m16s       Normal    NodeHasNoDiskPressure     node/minikube                             Node minikube status is now: NodeHasNoDiskPressure
+9m16s       Normal    NodeAllocatableEnforced   node/minikube                             Updated Node Allocatable limit across pods
+8m54s       Normal    SandboxChanged            pod/catalog-service-7798997c8d-449xn      Pod sandbox changed, it will be killed and re-created.
+8m53s       Warning   Rebooted                  node/minikube                             Node minikube has been rebooted, boot id: 0475175d-e938-4b1f-8778-9fa6cceada44
+8m54s       Normal    NodeHasSufficientPID      node/minikube                             Node minikube status is now: NodeHasSufficientPID
+8m54s       Normal    NodeHasNoDiskPressure     node/minikube                             Node minikube status is now: NodeHasNoDiskPressure
+8m54s       Normal    NodeHasSufficientMemory   node/minikube                             Node minikube status is now: NodeHasSufficientMemory
+8m46s       Normal    RegisteredNode            node/minikube                             Node minikube event: Registered Node minikube in Controller
+8m44s       Normal    Pulled                    pod/catalog-service-7798997c8d-449xn      Container image "oswapkmn/catalog-service:1.0.0" already present on machine and can be accessed by the pod
+8m44s       Normal    Created                   pod/catalog-service-7798997c8d-449xn      Container created
+8m43s       Normal    Started                   pod/catalog-service-7798997c8d-449xn      Container started
+8m38s       Normal    Starting                  node/minikube                             
+8m32s       Warning   Unhealthy                 pod/catalog-service-7798997c8d-449xn      Readiness probe failed: Get "http://10.244.0.3:8080/ready": dial tcp 10.244.0.3:8080: connect: connection refused
+27s         Warning   Unhealthy                 pod/catalog-service-7798997c8d-449xn      Readiness probe failed: HTTP probe failed with statuscode: 503
+8m1s        Normal    ScalingReplicaSet         deployment/core-demo-quarkus              Scaled up replica set core-demo-quarkus-59775f4489 from 0 to 2
+8m1s        Normal    SuccessfulCreate          replicaset/core-demo-quarkus-59775f4489   Created pod: core-demo-quarkus-59775f4489-tnfwc
+8m1s        Normal    SuccessfulCreate          replicaset/core-demo-quarkus-59775f4489   Created pod: core-demo-quarkus-59775f4489-4rfm5
+8m1s        Normal    Scheduled                 pod/core-demo-quarkus-59775f4489-tnfwc    Successfully assigned default/core-demo-quarkus-59775f4489-tnfwc to minikube
+8m1s        Normal    Scheduled                 pod/core-demo-quarkus-59775f4489-4rfm5    Successfully assigned default/core-demo-quarkus-59775f4489-4rfm5 to minikube
+7m59s       Normal    Created                   pod/core-demo-quarkus-59775f4489-tnfwc    Container created
+7m59s       Normal    Pulled                    pod/core-demo-quarkus-59775f4489-tnfwc    Container image "oswapkmn/catalog-service:1.0.0" already present on machine and can be accessed by the pod
+7m59s       Normal    Started                   pod/core-demo-quarkus-59775f4489-4rfm5    Container started
+7m59s       Normal    Created                   pod/core-demo-quarkus-59775f4489-4rfm5    Container created
+7m59s       Normal    Pulled                    pod/core-demo-quarkus-59775f4489-4rfm5    Container image "oswapkmn/catalog-service:1.0.0" already present on machine and can be accessed by the pod
+7m58s       Normal    Started                   pod/core-demo-quarkus-59775f4489-tnfwc    Container started
+
+=== 3. RED PLANA Y CONECTIVIDAD DIRECTA ===
+NAME                                 IP           NODE
+core-demo-quarkus-59775f4489-4rfm5   10.244.0.4   minikube
+core-demo-quarkus-59775f4489-tnfwc   10.244.0.5   minikube
+{
+    "status": "UP",
+    "checks": [
+        {
+            "name": "catalog-database-check",
+            "status": "UP"
+        }
+    ]
+}
+
+=== 4. JERARQUIA DEPLOYMENT -> REPLICASET -> PODS ===
+NAME                                READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/core-demo-quarkus   2/2     2            2           8m2s
+
+NAME                                           DESIRED   CURRENT   READY   AGE
+replicaset.apps/core-demo-quarkus-59775f4489   2         2         2       8m2s
+
+NAME                                     READY   STATUS    RESTARTS   AGE
+pod/core-demo-quarkus-59775f4489-4rfm5   1/1     Running   0          8m2s
+pod/core-demo-quarkus-59775f4489-tnfwc   1/1     Running   0          8m2s
