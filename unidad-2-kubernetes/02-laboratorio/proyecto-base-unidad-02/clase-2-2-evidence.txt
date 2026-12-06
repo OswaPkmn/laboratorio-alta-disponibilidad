@@ -1,0 +1,48 @@
+=== 1. PODS Y SERVICES ===
+NAME                                 READY   STATUS    RESTARTS   AGE
+catalog-service-659ddc6c77-wtn8m     1/1     Running   0          17m
+core-demo-quarkus-59775f4489-4rfm5   1/1     Running   0          45m
+core-demo-quarkus-59775f4489-tnfwc   1/1     Running   0          45m
+inventory-service-677cb866f6-bqvd5   1/1     Running   0          3m13s
+inventory-service-677cb866f6-qzzbb   1/1     Running   0          2m56s
+NAME                TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+catalog-service     ClusterIP   10.108.16.147   <none>        8080/TCP   16d
+inventory-service   ClusterIP   10.97.249.176   <none>        80/TCP     17m
+kubernetes          ClusterIP   10.96.0.1       <none>        443/TCP    16d
+
+=== 2. HISTORIAL Y REPLICASETS DE INVENTORY-SERVICE ===
+deployment.apps/inventory-service 
+REVISION  CHANGE-CAUSE
+4         <none>
+5         <none>
+
+NAME                           DESIRED   CURRENT   READY   AGE
+inventory-service-677cb866f6   2         2         2       17m
+inventory-service-79b967d957   0         0         0       9m34s
+
+=== 3. EVENTOS RECIENTES ===
+3m54s       Normal    Created                   pod/inventory-service-79b967d957-ktntw    Container created
+3m53s       Normal    Started                   pod/inventory-service-79b967d957-ktntw    Container started
+3m44s       Warning   Unhealthy                 pod/inventory-service-79b967d957-ktntw    Startup probe failed: Get "http://10.244.0.17:8080/health/started": dial tcp 10.244.0.17:8080: connect: connection refused
+3m39s       Warning   Unhealthy                 pod/inventory-service-79b967d957-ktntw    Startup probe failed: Get "http://10.244.0.17:8080/health/started": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+3m37s       Normal    SuccessfulDelete          replicaset/inventory-service-677cb866f6   Deleted pod: inventory-service-677cb866f6-9mpn9
+3m37s       Normal    Killing                   pod/inventory-service-677cb866f6-9mpn9    Stopping container inventory-service
+3m13s       Normal    SuccessfulCreate          replicaset/inventory-service-677cb866f6   Created pod: inventory-service-677cb866f6-bqvd5
+3m13s       Normal    Scheduled                 pod/inventory-service-677cb866f6-bqvd5    Successfully assigned default/inventory-service-677cb866f6-bqvd5 to minikube
+3m12s       Normal    Pulling                   pod/inventory-service-677cb866f6-bqvd5    Pulling image "oswapkmn/inventory-service:1.0.0"
+3m11s       Normal    Created                   pod/inventory-service-677cb866f6-bqvd5    Container created
+3m11s       Normal    Started                   pod/inventory-service-677cb866f6-bqvd5    Container started
+3m11s       Normal    Pulled                    pod/inventory-service-677cb866f6-bqvd5    Successfully pulled image "oswapkmn/inventory-service:1.0.0" in 1.32s (1.322s including waiting). Image size: 171598061 bytes.
+3m1s        Warning   Unhealthy                 pod/inventory-service-677cb866f6-bqvd5    Startup probe failed: Get "http://10.244.0.18:8080/health/started": dial tcp 10.244.0.18:8080: connect: connection refused
+2m56s       Normal    SuccessfulCreate          replicaset/inventory-service-677cb866f6   Created pod: inventory-service-677cb866f6-qzzbb
+2m56s       Normal    Killing                   pod/inventory-service-79b967d957-ktntw    Stopping container inventory-service
+2m56s       Normal    Scheduled                 pod/inventory-service-677cb866f6-qzzbb    Successfully assigned default/inventory-service-677cb866f6-qzzbb to minikube
+2m56s       Normal    SuccessfulDelete          replicaset/inventory-service-79b967d957   Deleted pod: inventory-service-79b967d957-ktntw
+2m55s       Normal    Pulling                   pod/inventory-service-677cb866f6-qzzbb    Pulling image "oswapkmn/inventory-service:1.0.0"
+2m53s       Normal    Pulled                    pod/inventory-service-677cb866f6-qzzbb    Successfully pulled image "oswapkmn/inventory-service:1.0.0" in 1.653s (1.653s including waiting). Image size: 171598061 bytes.
+2m53s       Normal    Started                   pod/inventory-service-677cb866f6-qzzbb    Container started
+2m53s       Normal    Created                   pod/inventory-service-677cb866f6-qzzbb    Container created
+2m43s       Warning   Unhealthy                 pod/inventory-service-677cb866f6-qzzbb    Startup probe failed: Get "http://10.244.0.19:8080/health/started": dial tcp 10.244.0.19:8080: connect: connection refused
+2m38s       Normal    SuccessfulDelete          replicaset/inventory-service-79b967d957   Deleted pod: inventory-service-79b967d957-b6cbv
+2m38s       Normal    Killing                   pod/inventory-service-79b967d957-b6cbv    Stopping container inventory-service
+2m36s       Warning   Unhealthy                 pod/inventory-service-79b967d957-b6cbv    Readiness probe failed: Get "http://10.244.0.16:8080/health/ready": dial tcp 10.244.0.16:8080: connect: connection refused
