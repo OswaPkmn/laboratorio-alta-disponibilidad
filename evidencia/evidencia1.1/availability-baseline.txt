@@ -1,0 +1,200 @@
+001 200 0.826591 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+002 200 0.013647 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+003 200 0.013437 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+004 200 0.009014 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+005 200 0.010941 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+006 200 0.009141 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+007 200 0.011508 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+008 200 0.011024 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+009 200 0.008121 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+010 200 0.014555 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+011 200 0.812322 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+012 200 0.010007 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+013 200 0.008299 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+014 200 0.016847 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+015 200 0.007186 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+016 200 0.006627 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+017 200 0.007776 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+018 200 0.008252 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+019 200 0.005566 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+020 200 0.809399 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+021 200 0.014450 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+022 200 0.009903 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+023 200 0.811514 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+024 200 0.022635 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+025 200 0.810985 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+026 200 0.809479 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+027 200 0.009679 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+028 200 0.010485 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+029 200 0.015911 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+030 200 0.819180 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+031 200 0.008546 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+032 200 0.009347 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+033 200 0.808343 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+034 200 0.013288 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+035 200 0.009373 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+036 200 0.008278 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+037 200 0.006162 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+038 200 0.010797 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+039 200 0.009964 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+040 200 0.810308 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+041 200 0.820717 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+042 200 0.015729 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+043 200 0.009964 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+044 200 0.013355 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+045 200 0.008625 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+046 200 0.006233 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+047 200 0.808355 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+048 200 0.007291 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+049 200 0.007159 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+050 200 0.005211 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+051 200 0.806460 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+052 200 0.017411 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+053 200 0.008719 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+054 200 0.009263 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+055 200 0.813093 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+056 200 0.010918 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+057 200 0.017025 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+058 200 0.009269 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+059 200 0.006197 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+060 200 0.811419 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+061 200 0.017970 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+062 200 0.008507 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+063 200 0.019424 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+064 200 0.010146 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+065 200 0.007078 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+066 200 0.007920 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+067 200 0.013317 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+068 200 0.009808 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+069 200 0.809888 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+070 200 0.006561 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+071 200 0.008103 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+072 200 0.012260 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+073 200 0.808147 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+074 200 0.009458 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+075 200 0.810093 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+076 200 0.813958 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+077 200 0.008764 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+078 200 0.008024 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+079 200 0.807815 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+080 200 0.013984 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+081 200 0.011413 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+082 200 0.010355 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+083 200 0.014832 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+084 200 0.808225 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+085 200 0.005905 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+086 200 0.006751 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+087 200 0.006698 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+088 200 0.006968 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+089 200 0.005299 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+090 200 0.004994 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+091 200 0.011885 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+092 200 0.009550 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+093 200 0.009446 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+094 200 0.007270 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+095 200 0.017050 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+096 200 0.012669 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+097 200 0.016380 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+098 200 0.809674 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+099 200 0.805366 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+100 200 0.006302 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+101 200 0.004583 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+102 200 0.005161 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+103 200 0.005389 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+104 200 0.003809 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+105 200 0.004622 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+106 200 0.004296 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+107 200 0.003170 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+108 200 0.005388 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+109 200 0.004794 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+110 200 0.004504 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+111 200 0.005684 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+112 200 0.805012 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+113 200 0.004332 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+114 200 0.004519 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+115 200 0.005285 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+116 200 0.005536 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+117 200 0.007578 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+118 200 0.005093 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+119 200 0.005310 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+120 200 0.003764 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+121 200 0.005760 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+122 200 0.003951 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+123 200 0.004338 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+124 200 0.005964 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+125 200 0.003539 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+126 200 0.004266 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+127 200 0.812190 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+128 200 0.809406 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+129 200 0.005985 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+130 200 0.005667 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+131 200 0.006390 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+132 200 0.004745 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+133 200 0.004952 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+134 200 0.005668 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+135 200 0.005549 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+136 200 0.006424 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+137 200 0.005029 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+138 200 0.005445 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+139 200 0.807781 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+140 200 0.006233 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+141 200 0.807732 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+142 200 0.015967 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+143 200 0.807234 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+144 200 0.006779 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+145 200 0.006256 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+146 200 0.005652 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+147 200 0.007032 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+148 200 0.008724 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+149 200 0.007946 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+150 200 0.008908 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+151 200 0.806923 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+152 200 0.022021 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+153 200 0.004589 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+154 200 0.005202 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+155 200 0.004695 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+156 200 0.005336 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+157 200 0.007050 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+158 200 0.006666 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+159 200 0.008459 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+160 200 0.004842 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+161 200 0.005553 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+162 200 0.808682 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+163 200 0.008347 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+164 200 0.007255 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+165 200 0.007816 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+166 200 0.016946 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+167 200 0.013891 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+168 200 0.810687 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+169 200 0.007839 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+170 200 0.006646 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+171 200 0.806032 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+172 200 0.007953 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+173 200 0.806680 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+174 200 0.006329 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+175 200 0.006546 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+176 200 0.005658 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+177 200 0.007745 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+178 200 0.005447 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+179 200 0.006331 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+180 200 0.005714 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+181 200 0.005396 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+182 200 0.006774 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+183 200 0.008041 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+184 200 0.007811 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+185 200 0.005452 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+186 200 0.006563 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+187 200 0.009319 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+188 200 0.007198 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+189 200 0.010766 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+190 200 0.810441 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+191 200 0.009436 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+192 200 0.807376 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+193 200 0.009071 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+194 200 0.806283 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+195 200 0.020898 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+196 200 0.006690 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+197 200 0.007994 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
+198 200 0.005873 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+199 200 0.005714 {"status":"SUCCESS","data":["Product A","Product B","Product C"]}
+200 200 0.005789 {"status":"DEGRADED_CACHE","data":["Product A (Cached)","Product B (Cached)"]}
